@@ -1,0 +1,3 @@
+export default function About() {
+  return <main className="mx-auto max-w-5xl px-4 py-12 text-slate-200 lg:px-8"><h1 className="text-4xl font-bold text-white">About the Platform</h1><p className="mt-4 text-lg text-slate-300">The AI-Powered Legal Assistant helps users understand contracts and legal documents with AI-generated summaries, clause detection, risk analysis, and conversational support in simple language.</p><div className="mt-8 grid gap-6 md:grid-cols-2"><article className="rounded-3xl border border-white/10 bg-white/5 p-6">Mission</article><article className="rounded-3xl border border-white/10 bg-white/5 p-6">Vision</article></div></main>;
+}

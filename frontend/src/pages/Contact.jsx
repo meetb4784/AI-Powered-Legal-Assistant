@@ -1,0 +1,3 @@
+export default function Contact() {
+  return <main className="mx-auto max-w-4xl px-4 py-12 text-slate-200 lg:px-8"><h1 className="text-4xl font-bold text-white">Contact</h1><form className="mt-8 rounded-3xl border border-white/10 bg-white/5 p-6"><input className="mb-4 w-full rounded-2xl border border-white/10 bg-slate-900 px-4 py-3" placeholder="Name" /><input className="mb-4 w-full rounded-2xl border border-white/10 bg-slate-900 px-4 py-3" placeholder="Email" /><textarea className="w-full rounded-2xl border border-white/10 bg-slate-900 px-4 py-3" rows="5" placeholder="Message" /></form></main>;
+}
